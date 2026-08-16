@@ -1,0 +1,9 @@
+#!/usr/bin/env node
+
+/**
+ * @file bin/dx
+ * @description Entry point for the DevX CLI.
+ * This file bootstraps the CLI by importing the core CLI module.
+ */
+
+import '../core/cli.js';
